@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rankinai": {
+      "type": "http",
+      "url": "https://my.rankinai.io/api/v1/mcp/directory"
+    }
+  }
+}

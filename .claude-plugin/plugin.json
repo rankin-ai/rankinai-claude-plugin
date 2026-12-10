@@ -1,0 +1,11 @@
+{
+  "name": "rankinai",
+  "displayName": "RankinAI",
+  "version": "0.1.0",
+  "description": "Read-only AI search visibility workflows for RankinAI: weekly visibility reports, competitor source gaps, week-over-week changes, hallucination review, and content ideas from your RankinAI brand data.",
+  "author": { "name": "RankinAI", "url": "https://rankinai.io" },
+  "homepage": "https://rankinai.io",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://rankinai.io/privacy",
+  "keywords": ["ai-visibility", "geo", "share-of-voice", "citations", "brand-monitoring", "seo"]
+}
