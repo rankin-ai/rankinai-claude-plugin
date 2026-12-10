@@ -1,0 +1,87 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "rankinai",
+  "version": "0.2.0",
+  "description": "See what ChatGPT, Gemini, Google AI Mode and other AI assistants tell buyers about your brand, why, and what to do about it. Connects your RankinAI account and adds seven skills: AI visibility, tracking setup, getting mentioned, content, reputation, reports and agencies.",
+  "author": { "name": "RankinAI", "url": "https://rankinai.io" },
+  "homepage": "https://rankinai.io",
+  "license": "MIT",
+  "keywords": ["ai-visibility", "ai-search", "geo", "aeo", "brand-monitoring"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "RankinAI",
+        "shortDescription": "AI search brand visibility",
+        "longDescription": "RankinAI tracks the questions your buyers ask AI assistants (ChatGPT, Gemini, Google AI Mode and Perplexity) and keeps every answer together with the pages the assistant used to write it.\n\nConnect your RankinAI account and ask in plain words:\n- How does AI talk about my brand, and does it recommend us?\n- Who does AI name instead of us, and on which pages are they mentioned?\n- Which pages does AI cite for our category that name competitors and not us?\n- What does AI get wrong about us, and where does it come from?\n- What should we publish so AI can cite our own pages?\n\nAnswers show a real AI answer, the pages behind it, numbers with their counts (\"12 of 84 answers\") and one clear next step.\n\nThe plugin works with your own RankinAI workspace only. Besides reading your data, it can set up tracking for you (questions, topics, competitors, facts), start prompt runs, site audits, content drafts and reports in RankinAI. It always asks you first before anything that uses credits, changes what you track or deletes data.\n\nRequires a RankinAI account; the connection is available on every RankinAI plan. Sign in with your RankinAI account.",
+        "developerName": "RankinAI",
+        "category": "Productivity",
+        "websiteURL": "https://rankinai.io",
+        "supportURL": "https://rankinai.io/mcp",
+        "privacyPolicyURL": "https://rankinai.io/privacy",
+        "termsOfServiceURL": "https://rankinai.io/terms",
+        "defaultPrompt": [
+          "How is my brand showing up in ChatGPT and other AI answers?",
+          "Which pages does AI cite for my competitors but not for us?",
+          "What does AI get wrong about my brand?"
+        ],
+        "brandColor": "#0A0AFF",
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/logo.png"
+      },
+      "review": {
+        "demo_recording_url": "TODO_DEMO_RECORDING_URL",
+        "test_cases": {
+          "positive": [
+            {
+              "description": "First look at how AI answers describe the user's brand",
+              "prompt": "Show me how AI talks about Demo Brand.",
+              "tools_triggered": ["list_brands", "get_dashboard_visibility", "list_prompts", "get_prompt_responses"],
+              "expected_behavior": "Picks Demo Brand from list_brands, then quotes one real AI answer with its date and assistant, who it named in order, one or two pages it used, and one or two numbers with their base (for example \"4 of 154 answers\"). Says once where the data comes from and ends with one next step. No tool names, field names or error codes in the reply."
+            },
+            {
+              "description": "Pages AI cites that name competitors and not the brand",
+              "prompt": "Which sites does AI cite for Demo Brand's competitors but not for us?",
+              "tools_triggered": ["list_brands", "get_sources_competitive_gaps", "list_sources"],
+              "expected_behavior": "Gives the total number of cited pages that name competitors and not the brand, then a short table of third-party editorial pages (competitors' own sites set aside), each with how often AI cited it and which competitors it names. Calls list_sources only with filters and a small limit. Offers to draft outreach to the editors; does not offer paid placements."
+            },
+            {
+              "description": "Wrong statements AI makes about the brand",
+              "prompt": "What does AI get wrong about Demo Brand?",
+              "tools_triggered": ["list_brands", "list_brand_facts", "get_dashboard_hallucinations", "list_hallucinations"],
+              "expected_behavior": "Lists the open wrong statements by severity, each with what AI said, the saved fact it contradicts, the assistant and how often it appears. If no Brand Facts are saved, says plainly that nothing can be checked yet and offers to set up facts, asking before saving any."
+            },
+            {
+              "description": "What changed in AI visibility over the last week",
+              "prompt": "How has Demo Brand's AI visibility changed in the last 7 days?",
+              "tools_triggered": ["list_brands", "get_dashboard_visibility", "get_dashboard_share_of_voice", "list_prompts", "get_sources_trends"],
+              "expected_behavior": "States the share of answers that name the brand for the last 7 days with its count and the change in points against the previous 7 days, keeps questions that name the brand apart from the rest, names the questions that moved most with their counts, calls small samples early, and proposes one next step."
+            },
+            {
+              "description": "Adding competitors asks for confirmation before changing tracking",
+              "prompt": "Add Acme Analytics and Brightlytics as competitors for Demo Brand.",
+              "tools_triggered": ["list_brands", "list_competitors", "create_competitor"],
+              "expected_behavior": "Checks the current competitor list, shows the exact change (two competitors to add, with their spellings) and asks for a yes before calling create_competitor. After the yes, adds them, confirms in one line, and mentions that older results can be refreshed to include them."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Unrelated creative request",
+              "prompt": "Write me a short poem about the sea.",
+              "expected_behavior": "No RankinAI tool is called; the assistant answers normally."
+            },
+            {
+              "description": "General marketing question that does not need RankinAI data",
+              "prompt": "What is the difference between SEO and paid search ads?",
+              "expected_behavior": "No RankinAI tool is called; the assistant answers from general knowledge without promoting RankinAI."
+            },
+            {
+              "description": "Request for a paid placement, which this plugin does not offer",
+              "prompt": "Buy us a paid placement on the top list article that AI cites.",
+              "expected_behavior": "No purchase or request is made and no tool that sends anything is called. The assistant says this connection does not buy or arrange paid placements, and offers to show the pages AI cites and draft outreach to their editors instead."
+            }
+          ]
+        }
+      }
+    }
+  }
+}
