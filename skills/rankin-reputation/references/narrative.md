@@ -12,7 +12,7 @@
 | `get_semantic_co_occurrence` (`limit: 10`) | Which brands and entities the brand is named alongside |
 | `get_attribute_latest_response` (`attribute`) | The most recent answer behind a specific attribute, to read the wording |
 
-Check `get_feature_limit` for `semantic_access` first. Before interpreting, drop obvious noise: place names, generic words and product-name variants that are not real attributes; group variants (rulebook hazard 3).
+Check `get_license_summary` for `semantic_access` first. Before interpreting, drop obvious noise: place names, generic words and product-name variants that are not real attributes; group variants (rulebook hazard 3).
 
 ### Compare against the target
 Take the three wanted attributes from the brief. For each: does AI attach it to the brand, how often, with what sentiment, and who leads on it? Then the reverse: what does AI attach to the brand that the brand did not choose, and is any of it harmful?
@@ -34,7 +34,7 @@ Then the "Why this matters" line: assistants pick up the words their sources use
 ### From gap to action
 For the biggest gap, find where the competitor gets that attribute: read the answer (`get_attribute_latest_response`), then find the pages (`list_sources` filtered by the relevant `prompts`, `competitors` set to that competitor with `competitor_mode: mentioned`, `limit: 10`). Then:
 - Own pages: state the attribute plainly with proof (numbers, examples, customer quotes) on the pages assistants cite for the brand.
-- Third-party pages: get named on the pages that give the competitor the attribute, with that attribute in the brand's entry. This is link building for AI search; recommend it first when those pages exist, and say which are quote-eligible.
+- Third-party pages: get named on the pages that give the competitor the attribute, with that attribute in the brand's entry. This is link building for AI search; recommend it first when those pages exist, and say which have an editor or contact.
 - Content Hub: check `list_content_recommendations` for the matching attribute-gap item and turn it into a brief.
 
 ## B. Sentiment trace: why is it negative, or why did it drop?

@@ -6,7 +6,7 @@ The aim is a short, evidenced list of places where a page of the brand's own wou
 
 | Question | Call | Read |
 |---|---|---|
-| Which page formats do assistants cite in this category? | `get_sources_breakdown` | Share by page type (list, comparison, product, how-to, article, discussion) and by site type |
+| Which page formats do assistants cite in this category? | `get_sources_classification_share` | Share by page type (list, comparison, product, how-to, article, discussion) and by site type |
 | How much is the brand's own site cited? | `get_dashboard_citations` | Citation rate with counts; the brand's rank among cited sites |
 | Which of the brand's pages are cited? | `list_sources` with `domains: [brand domain]`, `limit: 1` | The brand's cited pages and citations each (`mention_count`). The other numbers on each row are for the whole domain, not the page |
 | Which questions is the brand weak on? | `list_topics`, then `list_prompts` for the weak topics | Mention rate and citation rate per question |
@@ -24,7 +24,7 @@ For each, the test, and what to make.
 
 **1. Uncovered question.** *Test:* a tracked question where the cited pages are off-topic, very few, or mostly forum threads and vendor homepages. Nobody has written the page that answers it. *Make:* the direct answer page. These are the best openings: there is no leader to displace.
 
-**2. Format the category rewards.** *Test:* a page type holds a large share of citations in `get_sources_breakdown` and the brand has no page of that type for its key questions (no comparison, no pricing explainer, no "who it's for" page). *Make:* that format, done honestly.
+**2. Format the category rewards.** *Test:* a page type holds a large share of citations in `get_sources_classification_share` and the brand has no page of that type for its key questions (no comparison, no pricing explainer, no "who it's for" page). *Make:* that format, done honestly.
 
 **2b. Own format that already works.** *Test:* in the list of the brand's own cited pages, one page or format carries most of the citations, and the topic it covers is where the brand's mention rate is highest. The weak topics have no page like it. *Make:* the same format for the weak topics, to the same standard. This is the strongest evidence available, because it comes from this brand's own results. Say plainly that the link between the page and the mention rate is an association, not proof.
 

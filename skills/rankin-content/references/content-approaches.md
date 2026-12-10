@@ -15,11 +15,11 @@ Assistants that search the web answer by reading a handful of pages and repeatin
 | **Replace outdated information** | Update the page that carries the old fact, state the current one plainly with a date, and correct your profiles elsewhere | Old prices, old plans, old team sizes stop being repeated, once the sources agree | AI repeats something that used to be true |
 | **Answer a reservation** | Write the page that puts a criticism in context: who you are for, what the alternative is, what changed | The reservation still appears, but next to your side of it | A traced reservation that is fair or half-true |
 | **Carry a narrative** | Prove the thing you want to be known for with data, a case or a method, more than once | The attributes AI attaches to you over time | A narrative gap versus a competitor |
-| **Give outreach a destination** | Build a page worth linking to: original data, a useful comparison, a tool | Placements and mentions on other sites land on something strong, and editors have a reason to say yes | You are doing link building for AI search, or plan to |
-| **Trade on relevance** | Reach out to sites that publish similar pages of interest: offer your data, a quote, an update to their page, or a fair exchange of placements where both readers benefit | You get named on pages assistants already read, and they get a better page | There are cited pages in your space run by non-competitors |
+| **Give outreach a destination** | Build a page worth linking to: original data, a useful comparison, a tool | Mentions on other sites land on something strong, and editors have a reason to say yes | You are doing link building for AI search, or plan to |
+| **Trade on relevance** | Reach out to sites that publish similar pages of interest: offer your data, an expert comment or a correction that improves their page | You get named on pages assistants already read, and they get a better page | There are cited pages in your space run by non-competitors |
 | **Stay fresh** | Refresh pages that carry prices, comparisons and year-specific claims on a schedule | Fresher pages are cited more (evidence O2); stale ones drop out | You have cited pages that are ageing |
 
-On exchanging placements: keep it to sites that are relevant to your readers and to mentions that make editorial sense on the page. A swap that only exists for the link helps neither side's readers, and readers are who the assistant is trying to serve.
+Keep every mention editorial: it belongs on the page because it helps that page's readers. Do not propose link swaps or paid links; they help neither side's readers, and readers are who the assistant is trying to serve.
 
 ## What own content cannot do
 

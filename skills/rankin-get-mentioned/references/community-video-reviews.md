@@ -1,6 +1,6 @@
 # Communities, video, review platforms and LinkedIn
 
-These channels matter when, and only when, Rankin AI shows assistants citing them for this brand's prompts. Check first: `get_sources_breakdown` for `forum` and `social` domain types and `discussion` and `profile` URL types, and a filtered `list_sources` with `domains` set to the platform (for example `["reddit.com"]`, `["youtube.com"]`, `["g2.com"]`), `limit: 5`.
+These channels matter when, and only when, Rankin AI shows assistants citing them for this brand's prompts. Check first: `get_sources_classification_share` (`date_range: last_month`) for the `forum` and `social` site types and the `discussion` and `profile` page types, and a filtered `list_sources` with `domains` set to the platform (for example `["reddit.com"]`, `["youtube.com"]`, `["g2.com"]`), `limit: 5`.
 
 If a channel is absent from the brand's cited sources, say so and leave it out, even though industry studies rank it highly on average (evidence C2, C3). If present, show the count and the top pages, then use the playbook.
 

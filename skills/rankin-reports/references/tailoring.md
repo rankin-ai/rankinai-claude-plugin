@@ -12,7 +12,7 @@ Ask these in one message, as a short numbered list with the default shown. Skip 
 | 6 | Which questions? | Unbranded, branded or both (always shown apart); all topics or chosen ones | Both if both are tracked, unbranded first; all topics |
 | 7 | Which competitors to show? | All tracked, or up to five named | Top five tracked by mentions |
 | 8 | How much on actions? | None / agenda only / full plan with "why it matters" pages | Agenda plus one page per action |
-| 9 | Format and look? | PDF, shareable page, or both; saved report style, Rankin AI look, or other branding | PDF and page, saved report style |
+| 9 | Format and look? | PDF, HTML page, or both; the report style saved in Rankin AI, the Rankin AI look, or other branding (send the name, colour and logo) | PDF and HTML, the saved style if there is one, otherwise the Rankin AI look |
 
 If the user says "just make it" or is not there to answer: use the defaults, and state them in the first line of your reply.
 
@@ -42,7 +42,7 @@ Sections are defined in `sections-and-metrics.md` (A–G) and `actions.md`.
 
 **Competitor readout (8–12):** Cover, summary, scope, who AI names (mentions bars), by topic with top rival, share of voice (competitive first, brand voice share second, 7-day rolling line), rivals named but not tracked, their most cited pages, actions.
 
-**Citations and sources (8–12):** Cover, summary, scope, citations totals and donuts, top 15 sites, list articles that leave the brand out (verified), Reddit and YouTube if cited, actions with Get a quote.
+**Citations and sources (8–12):** Cover, summary, scope, citations totals and donuts, top 15 sites, list articles that leave the brand out (verified), Reddit and YouTube if cited, actions with outreach.
 
 **Reputation and accuracy (8–12):** Cover, summary, scope, sentiment split, weakest aspects with a short answer excerpt each, strongest vs competitors, wrong statements against Brand Facts, pages behind them, actions. If there is nothing to analyse (no mentions, no facts), say so on one page and give the switch-on steps; do not pad.
 
@@ -50,7 +50,7 @@ Sections are defined in `sections-and-metrics.md` (A–G) and `actions.md`.
 
 A slide that is hard to read fails, however complete it is. Prefer more slides to crowded ones.
 
-- **One idea per slide.** If a slide answers two questions, split it. Typical splits: "mentions overall" and "mentions by assistant"; "sentiment scores" and "what to watch"; "why get mentioned", "which pages" and "how Get a quote works"; "how we measured" and "branded vs unbranded".
+- **One idea per slide.** If a slide answers two questions, split it. Typical splits: "mentions overall" and "mentions by assistant"; "sentiment scores" and "what to watch"; "why get mentioned", "which pages" and "how to approach the editors"; "how we measured" and "branded vs unbranded".
 - **About 90 words a slide at most** (the builder warns above that). Tables count.
 - **One main block plus at most one callout.** Main block = a row of cards, a row of numbers, one chart, or one table. No lede under the title unless the title cannot carry the finding.
 - **Cards:** 2 or 3 in a row, never 4 with text. Title up to 8 words, text one or two short sentences (about 20 words), optional suggested action.

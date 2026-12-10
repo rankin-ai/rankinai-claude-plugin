@@ -1,6 +1,6 @@
-# Outreach: getting added to a cited page without a quote
+# Outreach: getting added to a cited page
 
-Use for placement targets that are not quote-eligible, for pitch projects, when the monthly requests are used up, or alongside quotes when there is no budget.
+Use for the editorial targets in the ranked list, for pitch projects as the proposed first month of work, and for corrections to third-party pages.
 
 ## Before writing
 
@@ -23,7 +23,7 @@ Rules:
 - Under about 130 words before the ready entry.
 - True facts only, matching Brand Facts.
 - Do not mention AI, citations or "your page is cited by ChatGPT" as leverage; the editor cares about their readers.
-- If a fee is requested, that is a paid placement: the user decides, and any required disclosure is the publisher's and user's responsibility. Say this plainly.
+- If the editor asks for a fee, tell the user plainly. Whether to pay is their decision; do not suggest it, and note that a paid mention must be disclosed as the publisher's rules and the law require.
 - Draft only. The user sends it from their own address; never send on their behalf unless they explicitly ask and a sending tool is connected.
 
 ## Follow-up
@@ -32,7 +32,7 @@ One follow-up after about a week with one new useful thing (an update, a data po
 
 ## Tracking
 
-Log each outreach in the brief's action log: page, contact, date sent, status. When added, treat it like a live placement and measure the same way.
+Log each outreach in the brief's action log: page, contact, date sent, status. When the brand is added, measure it as in SKILL.md.
 
 ## Digital PR for news and institutional pages
 

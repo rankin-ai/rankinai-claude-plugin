@@ -30,7 +30,7 @@ Vocabulary, in user words:
 
 | Lever | Plain meaning | Rankin AI feature | Skill |
 |---|---|---|---|
-| Earned | Get named on pages you don't own that AI already reads | Sources, Competitive gaps, Top Opportunities, Get a quote | rankin-get-mentioned |
+| Earned | Get named on pages you don't own that AI already reads | Sources, Competitive gaps, Top Opportunities | rankin-get-mentioned |
 | Owned | Make your own pages worth reading and citing | Content Hub, Site Audit | rankin-content |
 | Narrative and accuracy | Make what AI says about you true and favourable | Semantic Hub, Hallucination Monitor, Brand Facts | rankin-reputation |
 | Measurement (underlies all three) | Track the right questions | Prompts, Topics, Brand settings | rankin-setup |
@@ -48,7 +48,7 @@ Why earned usually comes first: for recommendation questions, assistants mostly 
 
 ## 4. Evidence library
 
-Quote only what is here, with its caveat. Studies describe averages across many brands; the user's own Rankin data is what decides their plan. If web search is available and the user asks for the latest research, search and cite what you find instead of relying on this list.
+Quote only what is here, with its caveat. Studies describe averages across many brands; the user's own Rankin data is what decides their plan. If the user asks for the latest research and the assistant can search the web, search and cite what you find instead of relying on this list. The studies below are cited for their findings; naming the company that ran one is not a suggestion to use its product.
 
 ### E. Earned: third-party pages drive recommendations
 | ID | Finding | Source, date | Caveat |

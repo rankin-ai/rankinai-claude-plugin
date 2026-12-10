@@ -6,16 +6,16 @@ Use these when a narrow request comes in and the matching Rankin skill is not in
 Why it matters: assistants answer differently depending on how a question is asked, so the tracked prompts decide what you can see. Branded-only tracking shows near 100% and hides the real picture.
 1. `get_brand`, `list_topics`, `list_prompts`. Split branded and unbranded.
 2. Propose prompts as real buyer questions: recommendation ("best X for Y"), comparison ("X vs Y", "alternatives to Z"), problem ("how do I ..."), and a few branded ("X reviews", "is X worth it"). Aim for most of the set unbranded when the goal is category visibility.
-3. Check `get_feature_limit` for `prompts_count`. Show the list, get a yes, then `add_prompts` grouped by topic.
+3. Check `get_license_summary` for `prompts_count`. Show the list, get a yes, then `add_prompts` grouped by topic.
 4. Add missing competitors (`create_competitor`) and aliases (`update_brand` with the full list).
 5. Add facts: `import_brand_facts` with a CSV of `fact_key,fact_value,category` for pricing, plans, founders, founding year, HQ and product names, taken from the brand's own site and confirmed by the user.
 
 ## Link building for AI search (full skill: rankin-get-mentioned)
 Why it matters: for "best X" questions, assistants mostly cite pages the brand does not own; brands named there get recommended (evidence E1 to E4).
 1. `get_sources_competitive_gaps` (`days: 30`, `limit: 10`) and filtered `list_sources` (`url_type` listicle, comparison, alternative; `mention_status: not_mentioned`; `limit: 10`).
-2. Keep third-party editorial and list pages. Set aside competitor-owned pages (they will not add you), marketplaces and directories (a listing task, not a placement), and forums and video (community tasks).
-3. Rank by citations, number of prompts fed, competitors present and `quote.eligible`.
-4. `get_quote_context` for remaining requests. Offer: request quotes for the top eligible pages (`create_quote_request`, one domain per request, cannot be withdrawn, needs a yes), or draft outreach to the editor.
+2. Keep third-party editorial and list pages. Set aside competitor-owned pages (they will not add you), marketplaces and directories (a listing task, not an outreach target), and forums and video (community tasks).
+3. Rank by citations, number of prompts fed and competitors present.
+4. Offer to draft outreach to the editors of the top pages (the user sends it).
 5. Log each target with a 30-day check (`get_source_url`).
 
 ## Owned content (full skill: rankin-content)
@@ -30,11 +30,11 @@ Why it matters: pages with clear facts, numbers, quotes and sources are more lik
 Why it matters: assistants repeat what their sources say. A wrong or negative claim usually traces back to a specific page.
 1. Sentiment: `list_prompts` for low `avgSentiment` with 20+ answers; read the answers with `get_prompt_responses` (`limit: 3`).
 2. Attributes: `get_semantic_gap` with `competitor` set to the main rival (never unfiltered; the full result is enormous) for attributes they lead; compare with what the brief says the brand wants to be known for.
-3. Trace: filtered `list_sources` for the prompt (`prompts: [id]`, `limit: 10`) to find the pages behind the claim. Own page → fix it. Third-party → correction request or placement. Review site → respond and ask real customers for reviews.
+3. Trace: filtered `list_sources` for the prompt (`prompts: [id]`, `limit: 10`) to find the pages behind the claim. Own page → fix it. Third-party → correction request or outreach to be named. Review site → respond and ask real customers for reviews.
 4. Hallucinations: `list_hallucinations` (`severity: high`), confirm the fact is current, fix the source, then `update_hallucination` resolve or dismiss.
 
 ## Agency work (full skill: rankin-for-agencies)
 1. Portfolio: run the Pulse pull per brand from `list_brands`; rank clients by drop in unbranded mention rate and by new high-severity hallucinations.
-2. Pitch: `create_brand` with `kind: "pitch"` (7 days, uses the pitch allowance; ask first), add prompts, wait for daily runs, then run Snapshot and Diagnose for the prospect. Get a quote is not available in pitch projects.
+2. Pitch: `create_brand` with `kind: "pitch"` (7 days, uses the pitch allowance; ask first), add prompts, wait for daily runs, then run Snapshot and Diagnose for the prospect.
 3. Credits: `get_credit_allocation`; adjust with `set_execution_plan`.
-4. Client report: `create_report` (`dashboard_summary`), white-label settings apply.
+4. Client report: `create_report` (`dashboard_summary`; uses one report, ask first). It uses the report style saved in the Rankin AI app.

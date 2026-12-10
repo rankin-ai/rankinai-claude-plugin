@@ -4,7 +4,7 @@ The diagnosis answers one question: of everything that could be holding this bra
 
 ## The pull (30-day window unless the brief says otherwise)
 
-Run independent calls together. Save raw results to files if you can, and compute rates in code rather than by eye.
+Run independent calls together. If you can run code, compute rates in code rather than by eye.
 
 | # | Call | Take from it |
 |---|---|---|
@@ -15,9 +15,9 @@ Run independent calls together. Save raw results to files if you can, and comput
 | 5 | `get_dashboard_citations` | Citation rate and the citation leaderboard |
 | 6 | `list_topics`, `list_prompts` | Per-topic and per-prompt `mentionRate`, `citationRate`, `avgSentiment`, `responseCount` |
 | 7 | `get_prompt` for the 3 weakest unbranded prompts | `allMentionedEntities` (full competitor list) and per-provider rates |
-| 8 | `get_sources_breakdown` (`last_month`) | Which kinds of sites and pages AI cites for this brand |
+| 8 | `get_sources_classification_share` (`date_range: last_month`) | Which kinds of sites and pages AI cites for this brand |
 | 9 | `get_sources_competitive_gaps` (`days: 30`, `limit: 10`) | `summary.totalGaps`, `topCompetitorInGaps`, top pages. Note how many of the top pages are competitors' own sites |
-| 10 | `list_sources` filtered: `url_type` listicle, comparison, alternative; `domain_type` editorial; `mention_status: not_mentioned`; `date_range: last_month`; `limit: 10` | Placement targets, `stats.totalSources` and `stats.uniqueDomains` for how many exist, and `quote.eligible`. Plus `get_quote_context` |
+| 10 | `list_sources` filtered: `url_type` listicle, comparison, alternative; `domain_type` editorial; `mention_status: not_mentioned`; `date_range: last_month`; `limit: 10` | Pages to get named on, with `stats.totalSources` and `stats.uniqueDomains` for how many exist |
 | 11 | `get_sources_opportunities` (`limit: 10`, `days: 30`) | Scored opportunities with `stats.hasBrand`, `stats.totalCitations`, `recommendation`. Retry once if it errors, then skip and say so |
 | 12 | `get_semantic_gap` with `competitor` set to the competitor to beat (`limit: 10`); never unfiltered | Attributes where that competitor leads (`table.rows`) |
 | 13 | `get_dashboard_hallucinations`, `list_brand_facts` | Open hallucinations by severity; whether facts exist at all |
@@ -59,7 +59,7 @@ Stage: <stage>. Unbranded mention rate <x>% (<n> of <N> answers). Branded <y>%.
 
 | Gap | Status | Evidence from Rankin AI | First fix |
 |---|---|---|---|
-| G3 Source | Severe | 84 cited pages name competitors, not you; top page cited 85 times (Sources, competitive gaps) | Get named on the top 3 eligible pages |
+| G3 Source | Severe | 84 cited pages name competitors, not you; top page cited 85 times (Sources, competitive gaps) | Get named on the top 3 pages (outreach) |
 | G2 Category | Present | ... | ... |
 | G1 Measurement | Present | Only 4 questions tracked, all naming the brand | Add 12 questions without the brand's name |
 | G4 Citation | OK | ... | |

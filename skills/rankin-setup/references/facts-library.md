@@ -45,7 +45,7 @@ Never write a plain fact from memory or from a third-party site. Show the full l
 
 ## Importing
 
-Check `get_feature_limit` for `facts_count` and `hallucinations_access`. Then `import_brand_facts` with CSV text, up to 500 rows:
+Check `get_license_summary` for `facts_count` and `hallucinations_access`. Then `import_brand_facts` with CSV text, up to 500 rows:
 
 ```csv
 fact_key,fact_value,category,valid_from,valid_to,notes

@@ -20,7 +20,7 @@ A pitch project is a 7-day AI visibility snapshot for a prospect's domain. It ru
 Use a custom date range covering the run days.
 - `get_dashboard_visibility`, `get_dashboard_share_of_voice`, `get_dashboard_citations`: check each assistant's `totalPrompts`; leave any with no answers out of the numbers and name only the assistants covered.
 - `list_prompts`, and `get_prompt` on the weakest unbranded prompts for `allMentionedEntities`.
-- `get_sources_breakdown`, `get_sources_competitive_gaps` (`limit: 10`), filtered `list_sources` for placement targets.
+- `get_sources_classification_share`, `get_sources_competitive_gaps` (`limit: 10`), filtered `list_sources` for pages to get named on.
 - `get_semantic_gap` with `competitor` set to the main rival (never unfiltered) and sentiment on the branded prompts.
 - One or two real answers with `get_prompt_responses` (`limit: 2`) to show, briefly quoted.
 
@@ -38,10 +38,10 @@ Structure it as a story the prospect recognises:
 
 Keep it to what the data shows. Do not promise outcomes or timelines beyond "changes typically take around 30 to 60 days and are not guaranteed". One study from the evidence library, with its caveat, is enough.
 
-Offer formats: a one-page summary, talking points, or slides if the assistant can make them. Offer a PDF from Rankin AI: `create_report` (`dashboard_summary`, with the custom dates) using the agency's white-label settings.
+Offer formats: a one-page summary, talking points, or slides if the assistant can make them. Offer a PDF from Rankin AI: `create_report` (`dashboard_summary`, with the custom dates; uses one report, ask first). It uses the report style saved in Rankin AI.
 
 ### 5. After the pitch
-- Won: `convert_pitch_project`. `in_place` keeps the data and cannot be undone; `clone` copies the setup to a new client brand and leaves the pitch as is. Either uses a client brand slot. Ask which. Then run onboarding (below). Get a quote becomes available once it is a brand project.
+- Won: `convert_pitch_project`. `in_place` keeps the data and cannot be undone; `clone` copies the setup to a new client brand and leaves the pitch as is. Either uses a client brand slot. Ask which. Then run onboarding (below).
 - Not won or undecided: set the execution plan inactive (`set_execution_plan` with `isActive: false`) to stop spending credits. Do not delete without asking.
 
 ## B. Onboarding a new client (brand project)

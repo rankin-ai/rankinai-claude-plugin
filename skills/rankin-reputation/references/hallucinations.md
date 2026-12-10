@@ -3,7 +3,7 @@
 A hallucination in Rankin AI is a claim in an AI answer that contradicts one of the brand's stored facts. The Hallucination Monitor can only catch what it has a fact for, so triage starts by checking the facts.
 
 ## 0. Is detection even possible?
-`get_feature_limit` (`hallucinations_access`), `list_brand_facts`. If there are no facts, say plainly that nothing can be detected yet, and build the list first (the rankin-setup skill has the full method; the short version: pricing, plans, what the product does and does not do, founders and CEO, founding year, HQ, taken from the brand's own site, confirmed by the user, imported with `import_brand_facts`). Also make sure a few branded factual prompts are tracked so there are answers to check.
+`get_license_summary` (`hallucinations_access`), `list_brand_facts`. If there are no facts, say plainly that nothing can be detected yet, and build the list first (the rankin-setup skill has the full method; the short version: pricing, plans, what the product does and does not do, founders and CEO, founding year, HQ, taken from the brand's own site, confirmed by the user, imported with `import_brand_facts`). Also make sure a few branded factual prompts are tracked so there are answers to check.
 
 ## 1. Pull
 - `get_dashboard_hallucinations` (30d): totals by severity and category, recent alerts.
@@ -46,7 +46,7 @@ Rank by harm, not only by Rankin's severity: errors about price, what the produc
 | Third-party page | Send a short correction with the source of truth and the exact replacement text. For cited lists, this is also the moment to be listed correctly (link building for AI search) |
 | Profile or directory | Update the listing |
 | Confusion with another entity | Make the brand's identity unmistakable: consistent name, a clear "about" statement, the distinguishing fact (industry, location) near the name on key pages and profiles; add the confusable name to the brief |
-| No source (training data) | Publish the correct fact prominently and consistently across own pages, profiles and the placements you earn; keep the fact in Brand Facts so the monitor shows when answers change |
+| No source (training data) | Publish the correct fact prominently and consistently across own pages, profiles and the mentions you earn; keep the fact in Brand Facts so the monitor shows when answers change |
 
 Some assistants offer a feedback control on answers; the user can use it, but it is not a dependable fix. Changing the sources is.
 

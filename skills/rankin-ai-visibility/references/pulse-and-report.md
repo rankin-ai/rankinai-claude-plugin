@@ -12,7 +12,7 @@ Run weekly or monthly. The point is to explain movement with evidence and to clo
 5. `get_dashboard_hallucinations`: anything new.
 6. `get_content_performance` if content has been published through Content Hub.
 7. For each action log row whose check date has passed:
-   - Placement or outreach: `get_source_url` for the page (use a 30d or 90d range; it errors if the page was not cited in the range) and `get_prompt` for the prompts it feeds.
+   - Outreach: `get_source_url` for the page (use a 30d or 90d range; it errors if the page was not cited in the range) and `get_prompt` for the prompts it feeds.
    - Content: `get_content_item_citations`.
    - Facts or narrative: `list_hallucinations` or the relevant Semantic Hub call.
 
@@ -45,14 +45,14 @@ Update the action log results and the baseline date in the brief.
 
 ## Report: for someone who was not in the room
 
-Ask who reads it and what they decide from it, unless the brief says. If the user has not said how it should look, use their saved report style from Rankin AI (`get_white_label_settings`; rulebook section 12): name, colour, footer, logo, and whether Rankin AI is named. Then:
+Ask who reads it and what they decide from it, unless the brief says. If the user has not said how it should look, use the report style saved in Rankin AI (`get_white_label_settings`; rulebook section 12): name, colour, footer, logo, and whether Rankin AI is named. Then:
 
 - **Executive version (default):** half a page. Where we stand, what changed, what we did, what it produced, what we do next and what we need. Plain words, no tool names, every number with its window.
 - **Working version:** the pulse plus the plan status table.
-- **PDF from Rankin AI:** offer `create_report` with `reportType: dashboard_summary` (spends one report; ask first), then `get_report` until completed and `get_report_download_url` (the link lasts 5 minutes, so fetch it when the user is ready). These PDFs already use the saved report style.
+- **PDF from Rankin AI:** offer `create_report` with `reportType: dashboard_summary` (spends one report; ask first), then `get_report` until completed and `get_report_download_url` (the link lasts 5 minutes, so fetch it when the user is ready). These PDFs already use the report style saved in the Rankin AI app.
 
 Rules for reports:
 - State the measurement basis once: how many prompts, which assistants, which window, tracked by Rankin AI.
 - Include one short "how AI answers work" paragraph for readers new to the topic. It makes the numbers meaningful.
-- Never present a correlation as a result of the work. Say "after the placement went live, the mention rate on that prompt went from A to B (counts)", and note other changes in the period.
+- Never present a correlation as a result of the work. Say "after the mention went live, the mention rate on that prompt went from A to B (counts)", and note other changes in the period.
 - If results are flat, say so, say what was learned, and say what changes.

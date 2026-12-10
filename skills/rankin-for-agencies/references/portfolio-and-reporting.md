@@ -13,7 +13,6 @@ Goal: one ranked list of clients with the reason each needs attention, in a few 
    - An assistant with no answers in the period: leave it out of the comparison so it does not read as a drop; mention it to the agency neutrally, never to the client as a fault.
    - Actions in the client's brief whose check date has passed.
    - Pitch projects expiring within two days.
-   - Clients with unused quote opportunities: eligible cited pages and no requests yet.
 5. Output:
 ```markdown
 ## Portfolio review: <date>, <n> clients checked
@@ -41,19 +40,19 @@ Ask once per client and store in their brief: who reads it, how often, what they
 ### Monthly report structure
 1. **Summary in three lines**: where the client stands, what changed, what happens next.
 2. **The numbers**: unbranded mention rate, share of voice, citation rate, each with change in points, counts, window and the assistants covered. Branded separately.
-3. **What we did**: actions from the brief's log this month (placements requested and live, pages published or optimized, facts and fixes).
+3. **What we did**: actions from the brief's log this month (outreach sent and mentions live, pages published or optimized, facts and fixes).
 4. **What it produced**: per action whose check date passed, before and after on the prompts it targeted, with counts. Flat results stated as flat.
 5. **What AI says**: one line on narrative; any hallucination found and fixed.
-6. **Next month**: up to three priorities, led by the next link-building targets, and what is needed from the client (approvals, budget, access).
+6. **Next month**: up to three priorities, led by the next link-building targets, and what is needed from the client (approvals, access).
 7. **How this is measured**: prompts tracked, assistants, daily or weekly runs. One short paragraph on how AI answers are built, for readers new to it.
 
 ### Producing it
 - Pull with the Pulse sequence (30d): dashboard visibility, share of voice, citations; `list_prompts`; `get_sources_trends`; hallucinations; `get_content_performance`; action checks with `get_source_url`, `get_prompt`, `get_content_item_citations`.
-- Style: by default every report uses the saved report style. `get_white_label_settings` gives the agency name, website, colour, footer and whether attribution is shown; `get_white_label_logo` gives the logo. If nothing is saved, use a neutral layout and suggest saving a style once. Change the saved settings only if asked (`update_white_label_settings` needs all five fields and the `expected` object exactly as returned; owners and admins only).
+- Style: by default every report uses the report style saved in Rankin AI. `get_white_label_settings` gives the agency name, website, colour, footer and whether attribution is shown; `get_white_label_logo` gives the logo. If nothing is saved, use a neutral layout. These tools only read the style; it is set and changed in the Rankin AI app, not here.
 - PDF: `create_report` with `reportType: dashboard_summary` and `parameters` (for example `timeRange: "30d"`; all values are strings), `sendEmail` optional. It spends one report (check `reports_generation_count`); poll `get_report`; fetch `get_report_download_url` when the user is ready, since the link lasts 5 minutes. `prompt_execution` reports cover specific prompts or topics; `site_audit` reports need a completed audit id.
 - Write the cover note to the client in the agency's voice: three sentences, one number, one next step. Draft only; the user sends it.
 
 ### Rules
-- Never claim a result the data does not show, and never present a correlation as caused by the work. "After the placement went live on <date>, the mention rate on '<prompt>' went from A (n) to B (n)" is the form.
+- Never claim a result the data does not show, and never present a correlation as caused by the work. "After the mention went live on <date>, the mention rate on '<prompt>' went from A (n) to B (n)" is the form.
 - If tracking changed during the month, say which comparisons are not like for like.
 - Keep each client's report strictly to that client's data.

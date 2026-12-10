@@ -1,7 +1,7 @@
 ---
 name: rankin-reports
-description: Builds designed AI visibility reports from a brand's live Rankin AI data, as a PDF and a shareable page in the user's saved report style. Asks a few tailoring questions (reader, goal, length, period, focus, actions), then produces a short, low-text report with mentions, position, share of voice, topics, citations, the most cited sites, sentiment, accuracy, site audit and an action plan, always splitting branded from unbranded questions and regions. Use whenever the user asks for an AI visibility report, readout, baseline, audit report, monthly or quarterly report, executive summary, one-pager, competitor report, citation or sources report, a deck or PDF of their Rankin AI data, something to send to a boss, client or stakeholder, or says "report", "readout", "export" or "present the results". Requires the Rankin AI MCP connector.
-compatibility: Requires the Rankin AI MCP connector. The designed PDF needs code execution (Python with Playwright or a Chrome binary); without it the skill falls back to a formatted document.
+description: Builds designed AI visibility reports from a brand's live Rankin AI data, as a PDF and an HTML page in the report style saved in Rankin AI or the Rankin AI look. Asks a few tailoring questions (reader, goal, length, period, focus, actions), then produces a short, low-text report with mentions, position, share of voice, topics, citations, the most cited sites, sentiment, accuracy, site audit and an action plan, always splitting branded from unbranded questions and regions. Use when the user asks for a report, readout, baseline, monthly or quarterly update, executive summary, one-pager, deck or PDF about their AI visibility or their Rankin AI data: how AI assistants such as ChatGPT, Gemini or Google AI Mode mention the brand, competitors in AI answers, or the sources AI cites; or wants such a report to send to a boss, client or stakeholder. Requires the Rankin AI connector.
+compatibility: Requires the Rankin AI connector. The designed PDF needs code execution (Python with Playwright or a Chrome binary); without it the skill falls back to a formatted document.
 ---
 
 # Rankin AI reports
@@ -10,7 +10,7 @@ A report is for a reader who was not in the conversation and has two minutes. So
 
 ## Before the first Rankin call
 
-Read `references/rankin-core.md`. It is short and it governs everything: the first reply, the plain words, the engine line, the proactive offers, what needs a yes. Open the other references only when a step needs them: `rankin-rules.md` (tool details, traps, metric definitions), `how-ai-visibility-works.md` (before quoting research), `gap-tracing.md` (to trace a statement to its page), `visibility-brief.md` (if a brief is kept).
+Read `references/rankin-core.md`. It is short and it governs everything: the first reply, the plain words, saying once where the data comes from, the next move, what needs a yes. Open the other references only when a step needs them: `rankin-rules.md` (tool details, traps, metric definitions), `how-ai-visibility-works.md` (before quoting research), `gap-tracing.md` (to trace a statement to its page), `visibility-brief.md` (when the user pasted a brief, or a plan should carry over to the next conversation).
 
 If a Visibility Brief exists, read it: it holds the goal, the baseline and the action log, and answers most tailoring questions.
 
@@ -21,22 +21,22 @@ If a Visibility Brief exists, read it: it holds the goal, the baseline and the a
 3. **Check before you write.**
    - Mention rate 0%? Check the brand's aliases first (rulebook section 3) and say so if they are missing.
    - Under about 30 answers behind a number: label it "too early to call".
-   - Any page you name as a placement target: open it and confirm the brand is absent. Mark unopened ones "Not opened".
+   - Any page you name as an outreach target: open it and confirm the brand is absent. Mark unopened ones "Not opened".
    - A section with no data (no branded prompts, no mentions to score sentiment on, no brand facts, no site audit) is not dropped silently: it goes on one "not measured yet" page with what switches it on.
-4. **Style.** `get_white_label_settings`. If a style is saved, use it (name, website, colour, footer note, attribution, logo via `get_white_label_logo`). If none is saved, use the Rankin AI look (the script default) and mention once that a report style can be saved in Rankin AI. An explicit request from the user wins.
+4. **Style.** `get_white_label_settings` reads the report style saved in the Rankin AI app. If one is saved, use it (name, website, colour, footer note, attribution, logo via `get_white_label_logo`) and say so in one line. If none is saved, use the Rankin AI look (the script default). If the user wants other branding for this report, ask in the chat for the name, colour, footer line and logo image, and use only what they give. These tools only read the style; it is changed in the Rankin AI app. An explicit request from the user wins.
 5. **Build.** Write the report spec (JSON) and run the builder. Format: `references/report-spec.md`.
    ```
    python3 scripts/build_report.py spec.json out_dir
    ```
    It writes `report.html` (self-contained) and `report.pdf`, and prints `WARN` lines for pages with too many words, tables that are too long, or content that runs off the page. Fix every warning about overflow; treat word warnings as a prompt to cut.
-6. **Look at it.** Open the rendered pages and check them before sending. Then deliver the PDF, and publish the HTML as a page when the surface supports it.
+6. **Look at it.** Open the rendered pages and check them before sending. Then deliver the PDF and the HTML file.
 7. **Close.** In chat: three lines on what the report says, what you could not verify, and one next step in Rankin AI. Update the brief's baseline and action log if one exists.
 
 If code cannot run in this environment, write the same pages as a formatted document (headings, short tables, the same order and wording rules) and say that the designed PDF needs code execution. Rankin AI's own PDF is also available with `create_report` (spends one report from the plan; ask first).
 
 ## Rules that make it a good report
 
-- **Title = finding.** "AI names you in 12% of answers; Semrush in 61%", not "Mentions overview".
+- **Title = finding.** "AI names you in 12% of answers; your top rival in 61%", not "Mentions overview".
 - **Count and window on every number.** "0 of 1,594 answers, 1–28 Nov", never a bare percentage.
 - **Branded and unbranded never mix.** A question that names the brand almost always gets the brand in the answer, so a blended rate flatters. Report unbranded first; branded on its own page. Explain this in one sentence on the scope page.
 - **Regions never mix.** One set of pages per country, or one country per report.
@@ -66,6 +66,6 @@ Section order for each type is in `references/tailoring.md`.
 | Need | Skill |
 |---|---|
 | The diagnosis or strategy behind the report | rankin-ai-visibility |
-| Request quotes or run outreach for the pages in the report | rankin-get-mentioned |
+| Draft outreach for the pages in the report | rankin-get-mentioned |
 | Fix tracking (aliases, prompts, facts) found while reporting | rankin-setup |
 | Client-facing proposals, briefs, portfolio views | rankin-for-agencies |

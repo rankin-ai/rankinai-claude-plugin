@@ -21,25 +21,23 @@ Four is the ceiling, voice included. If the brief or the conversation answers on
 1. **What should this content achieve, and for whom?** Offer the goals from `content-approaches.md` in plain words (get recommended more for a topic, correct or update what AI says, answer a reservation, own a theme, support outreach) and ask who the reader is and what they are deciding ("head of talent at a 50-person fintech, choosing an agency").
 2. **What can you say that others can't?** Own data, numbers, customer results, a method, a strong opinion. Ask for the actual figures and whether they can be published. This is the question that matters most: unique, checkable facts are what make a page worth citing. Never drop this one.
 3. **Any limits?** What must not be claimed or named, and who reviews and publishes, and where the piece will live.
-4. **How should it sound?** Ask for one of: a writing-style skill, a style guide, a knowledge base, or two or three pages they consider "this is us".
+4. **How should it sound?** Ask them to paste or upload a style guide, or name two or three pages they consider "this is us".
 
 Everything else (cadence, formats they like, pages they dislike) can come up later, when a specific piece needs it.
 
 ## Voice material: where to look
 
-Check in this order and use the first that exists. Tell the user which you used.
+Use only what the user gives you in this conversation, in this order, and tell the user which you used. Do not search drives, knowledge bases or other connected tools for it, and do not load other skills.
 
-1. **A skill the user has for their voice or brand** (a tone-of-voice, brand or writing-style skill in the available skills list). Load it and follow it for the draft.
-2. **A style guide or brand book** the user uploaded, or one in a connected drive or knowledge base. Search for it before asking.
-3. **A project or knowledge base** attached to the conversation: product docs, positioning, messaging, past content.
-4. **Sample pages** the user names. Read them and note: sentence length, person ("we" or the brand name), formality, how claims are backed, use of headings and lists, spelling variant.
-5. **The brand's own site**, if nothing else: read the homepage and two recent articles. Say plainly that this is an inference.
+1. **A style guide or brand book** the user pasted or uploaded here.
+2. **Sample pages or texts** the user pastes or names. Read them and note: sentence length, person ("we" or the brand name), formality, how claims are backed, use of headings and lists, spelling variant.
+3. **The brand's own site**, if nothing else and the assistant can read web pages: the homepage and two recent articles. Say plainly that this is an inference.
 
 Write a five-line voice note and show it to the user before drafting: person, tone, sentence style, words they use, words they avoid.
 
 ## Record it
 
-Add a "Content" block to the Visibility Brief if one is kept: goal, reader, unique facts available, off-limits, publishing owner and cadence, voice source. Next time, read it instead of asking.
+Add a "Content" block to the Visibility Brief you print for the user (`visibility-brief.md`): goal, reader, unique facts available, off-limits, publishing owner and cadence, voice note. If they paste it next time, read it instead of asking.
 
 ## When the user wants to skip it
 

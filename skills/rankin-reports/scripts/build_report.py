@@ -421,7 +421,7 @@ def to_pdf(html_path, pdf_path):
     except Exception as e:  # fall back to a Chrome binary
         for exe in ("google-chrome", "chromium", "chromium-browser"):
             if shutil.which(exe):
-                r = subprocess.run([exe, "--headless", "--no-sandbox", "--disable-gpu", f"--print-to-pdf={pdf_path}",
+                r = subprocess.run([exe, "--headless", "--disable-gpu", f"--print-to-pdf={pdf_path}",
                                     "--no-pdf-header-footer", html_path.as_uri()], capture_output=True)
                 if r.returncode == 0 and pdf_path.exists():
                     return True

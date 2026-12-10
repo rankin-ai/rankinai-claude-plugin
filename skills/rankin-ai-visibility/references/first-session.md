@@ -29,7 +29,7 @@ A user's first brand is run straight after onboarding. So do not offer to run an
    - The brand's name is written more than one way and has no aliases saved.
    - A main competitor is missing or misspelled.
 4. Tell them what they will be able to see once answers land: who AI names for each question, the pages it reads, and where they are missing.
-5. Offer: "I'll walk you through the first answers as soon as they're in. Say 'show me' in a few minutes." If the surface can schedule, offer a check-in.
+5. Offer: "I'll walk you through the first answers as soon as they're in. Say 'show me' in a few minutes."
 
 If the run is done, go to section 4.
 
@@ -71,13 +71,13 @@ Each choice maps to a skill: Fix what's tracked rankin-setup, 1 this skill (Diag
 
 ## 6. "Guide me": the four-step path
 
-For users who want to be led. One step per conversation or per week; at the end of each, say what was done, what changed, and what the next step is. Keep it in the Visibility Brief if one is kept.
+For users who want to be led. One step per conversation or per week; at the end of each, say what was done, what changed, and what the next step is, and put it in the Visibility Brief you print for the user (`visibility-brief.md`).
 
 | Step | What we do | What they learn | What they have at the end |
 |---|---|---|---|
 | **1. See** | Read a real answer, the pages behind it, and where they stand per question | How an AI answer is built | A one-page picture of where they stand |
 | **2. Measure the right thing** | Check the questions, competitors, name spellings; save Brand Facts | Why the questions tracked decide every number | Tracking they can trust |
-| **3. Act** | Pick the first pages to get named on and request quotes or draft outreach; or, if their own pages are what AI reads, pick the first page to write | Where the answer is decided, and what can change it | The first actions under way |
+| **3. Act** | Pick the first pages to get named on and draft the outreach; or, if their own pages are what AI reads, pick the first page to write | Where the answer is decided, and what can change it | The first actions under way |
 | **4. Check** | Compare the same questions after 30 days; trace anything wrong AI says | Why a count over time is the only proof | A before and after, and the next three moves |
 
 Tell them at the start that this takes about a month of calendar time and a few minutes per step, and that changes in AI answers usually take weeks to show.

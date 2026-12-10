@@ -10,7 +10,7 @@ Rankin AI's Site Audit checks a page or a crawl of the site for E-E-A-T (experie
 
 ## Flow
 
-1. **Choose pages.** `list_analysis_pages` for saved URLs; add with `create_analysis_page` (must be on the brand's domain). Audit the pages that matter for the plan: the homepage, pricing, the main product or category pages, and the pages used as link targets for placements. Check `get_feature_limit` for `audit_execution_count` and `pages_per_audit`.
+1. **Choose pages.** `list_analysis_pages` for saved URLs; add with `create_analysis_page` (must be on the brand's domain). Audit the pages that matter for the plan: the homepage, pricing, the main product or category pages, and the pages that outreach points to. Check `get_license_summary` for `audit_execution_count` and `pages_per_audit`.
 2. **Start.** `start_site_audit` with `url`; `max_pages: 1` audits that page only, higher values crawl from it (`crawl_depth` 1 to 5). It spends 1 site audit credit whatever the page count, and a brand can run one audit at a time. Ask first.
 3. **Wait.** Poll `get_site_audit_status` about every 30 seconds until completed or failed. Tell the user it takes minutes.
 4. **Read.** `get_site_audit` for pages, scores, recommendations, issues and strengths. It can be large; work from the recommendations and issues lists. `get_dashboard_eeat` gives the headline scores and the change since the previous audit.

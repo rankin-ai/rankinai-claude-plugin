@@ -17,7 +17,7 @@ Writes `out_dir/report.html` (one file, fonts embedded, 16:9 pages) and `out_dir
 }
 ```
 - `meta.scope` is the footer line on every page; a page can override it with its own `scope`.
-- `style` comes from the saved report style. Leave `logo` out and set `"rankin_default": true` to use the bundled Rankin AI mark. `attribution: true` adds "Data: Rankin AI"; with `false`, do not name Rankin AI anywhere in the text either.
+- `style` comes from the report style saved in Rankin AI (`get_white_label_settings`), or from branding the user gave in the chat. Leave `logo` out and set `"rankin_default": true` to use the bundled Rankin AI mark. `attribution: true` adds "Data: Rankin AI"; with `false`, do not name Rankin AI anywhere in the text either.
 
 ## Pages
 

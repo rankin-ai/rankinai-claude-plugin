@@ -44,11 +44,11 @@ Never present "Likely" or "No source found" as "Found". If a page could not be o
 | The brand's profile on a directory or review site | Yes | Update the profile (services, pricing model, locations, year). Complete it if thin |
 | A customer review | No, and never try to remove an honest one | Reply publicly and specifically. Fix the cause if it is real. Ask recent, relevant clients for reviews that speak to the same point. Never write or buy reviews |
 | An editorial article, factually wrong | Sometimes | Ask the editor for a correction with evidence. Short, polite, one ask |
-| An editorial article, opinion or old comparison | Rarely | Cover it: get the current picture onto other pages AI cites for the same questions (Get a quote or outreach), and publish the brand's own answer |
+| An editorial article, opinion or old comparison | Rarely | Cover it: get the current picture onto other pages AI cites for the same questions (outreach to their editors), and publish the brand's own answer |
 | A forum or Reddit thread | No | A named team member answers honestly in the thread, saying who they work for. Answer the concern first |
 | A competitor's page | No | Cover it: an honest comparison page on the brand's site, plus independent pages that give the other side |
 | Wrong entity | Indirectly | Make the brand unmistakable: one consistent name, a clear "who we are" line with industry and location on key pages and profiles, claim the brand's own profile on the platform where the other company appears. Add the confusable names to the brief and check the brand's aliases do not include them |
-| No source found | No page to fix | Cover it: state the correct, current fact clearly on the brand's own pages and profiles, and on the placements it earns |
+| No source found | No page to fix | Cover it: state the correct, current fact clearly on the brand's own pages and profiles, and on the pages that come to mention it |
 
 **"Cover" means giving assistants a better page to read on the same point, not hiding the old one.** If the negative statement is true and fair (for example, "expensive for very small teams"), do not try to bury it. Address it: say who the product is for, show the cheaper option if there is one, and let the context stand next to the criticism.
 
@@ -64,7 +64,7 @@ Keep it to the three gaps that matter most. For each:
 **Where it comes from:** <page and site>: **Found / Likely / Wrong entity / No source found**. <one line of what the page shows, or what could not be checked>
 **Can it be fixed?** <Yes: how. / Not directly: why.>
 **Do this:** <one or two concrete steps, the first one doable this week>
-**In Rankin AI:** <the feature that helps: Brand Facts to track it, Get a quote for a covering placement, Content Hub for the page, Sources to watch the page>
+**In Rankin AI:** <the feature that helps: Brand Facts to track it, Content Hub for the page, Sources to watch the page>
 **How we'll know:** <the statement stops appearing in answers to this prompt; check in 30 days>
 ```
 

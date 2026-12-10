@@ -18,7 +18,7 @@ Prefill everything visible in Rankin AI (brand, tracked competitors, topics) and
 6. Anything AI assistants or the web get wrong about you today?
 7. Facts we must get exactly right: pricing and plans, what you do and do not offer, founders and leadership, locations. A link to each source page.
 8. What can your team do each month: approve copy, publish pages, edit the site, give customer quotes, ask customers for reviews? Who signs off?
-9. Is there a budget for placements on third-party pages? A rough monthly range is enough.
+9. Who on your side approves outreach to editors and publishers, and how quickly?
 10. Anything off limits: claims, competitors we must not name, sites to avoid, legal review.
 
 Keep it to one page. Offer it as a form-style document or as questions for a call.
@@ -31,17 +31,16 @@ Purpose: show the client you understood them and what the data says, and agree t
 2. **Where you stand**: mention rate on category questions with counts, window and assistants; who is named instead; branded questions separately. One real answer, briefly quoted.
 3. **Why**: how assistants build these answers, in one short paragraph, and the pages they read for this category.
 4. **What we will do in month 1**: up to three priorities. The first is getting named on specific cited pages (link building for AI search), listed in a table.
-5. **What we need from you**: approvals, link target page, the description to use, budget range, access.
+5. **What we need from you**: approvals, link target page, the description to use, access.
 6. **How we will report**: what, how often, which numbers.
 
-## 3. Proposal or scope (for a prospect or an upsell)
+## 3. Proposal or scope (for a prospect, or more work for a client)
 
 Purpose: turn the pitch data into an offer. Structure: the situation in their own numbers; the cause; the work, by month; what they get and when (reports, check dates); what is needed from them; the agency's terms.
 
 - Use the prospect's own data from the pitch project. Give every rate with its count and say it is a short snapshot.
 - Set expectations: changes typically take around 30 to 60 days and are not guaranteed.
 - The agency's fees are the agency's decision. Leave a clearly marked place for them; suggest numbers only if asked.
-- Do not include publisher prices unless a quote has returned them.
 
 ## 4. Monthly report
 
@@ -49,11 +48,11 @@ See `portfolio-and-reporting.md` for the structure and the pull. Lead the "next 
 
 ## 5. Short update (between reports)
 
-Purpose: keep the client informed in under a minute. Three to five sentences: one number that moved (with counts), one thing done, one thing coming, one thing needed from them. Use it when a placement goes live, a wrong fact is fixed, or a competitor moves.
+Purpose: keep the client informed in under a minute. Three to five sentences: one number that moved (with counts), one thing done, one thing coming, one thing needed from them. Use it when a new mention goes live, a wrong fact is fixed, or a competitor moves.
 
-## 6. Placement approval request
+## 6. Outreach approval request
 
-Purpose: get a fast yes on a specific placement. Include: the page (title and link), why it matters (how often assistants cited it for the client's questions, which competitors are on it), the price and link type from the quote, the exact text proposed for the mention, the page it will link to, and what is measured afterwards. End with a yes or no question and a date.
+Purpose: get a fast yes to approach a specific page. Include: the page (title and link), why it matters (how often assistants cited it for the client's questions, which competitors are on it), the exact text proposed for the mention, the page it will link to, who sends the message, and what is measured afterwards. End with a yes or no question and a date.
 
 ## 7. Bad news note
 

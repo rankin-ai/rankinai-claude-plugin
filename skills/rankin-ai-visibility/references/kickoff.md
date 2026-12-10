@@ -21,7 +21,7 @@ A plan is only as good as its fit with the user's goal and with what their team 
    - Report to a boss or client
 2. **Buyer.** Who asks AI about this category, and what do they ask? Ask for the role, the company type and two or three real questions a buyer would type. Offer what the tracked prompts suggest and let them correct it.
 3. **Capacity.** What can the team do in the next 30 days? Offer a quick pick list:
-   - Budget for placements or link building per month (a figure, or none)
+   - Outreach and digital PR: who can write to editors and publishers, and how many hours a month (or none)
    - Content: who writes, how many pieces a month
    - Website changes: who can edit pages, how fast
    - Community, video, customer reviews: what is realistic
@@ -46,16 +46,16 @@ Ask at most four of these.
 | Answer | Effect |
 |---|---|
 | Goal: win category recommendations | Weight unbranded prompts; link building for AI search leads; comparison and "best for" content second |
-| Goal: defend reputation | Weight branded prompts ("reviews", "is it good", "vs"); trace negative claims to their source pages; review platforms and placements on the pages behind the claims |
+| Goal: defend reputation | Weight branded prompts ("reviews", "is it good", "vs"); trace negative claims to their source pages; review platforms and corrections on the pages behind the claims |
 | Goal: fix facts | Brand Facts and hallucination triage lead; then fix the source pages |
 | Goal: new market | Add the country, localized prompts, and target cited pages in that market |
-| Goal: launch | New topic and prompts for the product; facts for the product; placements on category pages before launch day content |
-| Budget for placements: yes | Request quotes for the top eligible pages in week 1 |
-| Budget: none | Same targets, by outreach; still request quotes to learn prices; lean harder on owned content |
+| Goal: launch | New topic and prompts for the product; facts for the product; getting named on category pages before launch day content |
+| Outreach capacity: yes | Start outreach to the top pages in week 1 |
+| Outreach capacity: none | Keep the target list for later; lean on profiles the brand controls and on owned content |
 | No writer | Use Content Hub drafts and optimization, fewer pieces, user reviews before publishing |
 | No site access | Skip site audit fixes for now; note them for later |
 | Regulated industry | Every claim checked against Brand Facts; no review solicitation without compliance sign-off |
 
 ## Finish
 
-Write the brief with the template in `visibility-brief.md`, baseline included, and save it. Show the user a five-line summary of what you understood and ask for one confirmation. Then go straight to Diagnose; do not make the user ask.
+Write the brief with the template in `visibility-brief.md`, baseline included; you print it for the user at the end of the conversation. Show the user a five-line summary of what you understood and ask for one confirmation. Then go straight to Diagnose; do not make the user ask.

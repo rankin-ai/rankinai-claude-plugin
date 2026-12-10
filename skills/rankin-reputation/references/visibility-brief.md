@@ -1,15 +1,16 @@
-# The Visibility Brief: shared memory for all Rankin skills
+# The Visibility Brief: what carries over between conversations
 
-The brief is one short document per brand. It holds what Rankin AI cannot know by itself (the goal, the buyer, what the team can do) plus the baseline and the action log. Every Rankin skill reads it first and updates it last, so advice stays consistent across skills, sessions and teammates.
+The brief is one short document per brand. It holds what Rankin AI cannot know by itself (the goal, the buyer, what the team can do) plus the baseline and the action log. When the user brings it into a conversation, every Rankin skill reads it first, so advice stays consistent across skills, conversations and teammates.
 
-## Where it lives
+## Where it lives: with the user
 
-Use the most durable place the current assistant offers, in this order:
-1. A file named `rankin-brief-<brand>.md` in the user's working folder or project, if you can read and write files.
-2. The assistant's project knowledge or memory, if it has one.
-3. Otherwise, print the brief in a code block at the end of the session and ask the user to keep it and paste it back next time.
+The user keeps the brief. You never save it anywhere yourself.
 
-At session start, look for it in the same order. If none exists, do not block: rebuild a minimal brief from `get_brand`, `list_topics` and the three most important questions (goal, buyer, capacity), and mark it "draft".
+- **At the start:** if the user pasted or uploaded a brief in this conversation, read it before pulling data. Do not look for one in the assistant's memory, project knowledge, earlier conversations or files, and do not ask the assistant to remember it.
+- **No brief:** do not block. Work from `get_brand`, `list_topics` and the user's answers, and build a draft as you go.
+- **At the end:** when a plan, a baseline or the action log was made or changed in this conversation, print the whole brief once in a code block, and say in one line: "Here is your brief. Copy it and paste it at the start of our next conversation, so I can pick up where we left off."
+
+"Update the brief" in any Rankin skill means updating this in-conversation version, which you print at the end. Offer it; if the user does not want it, carry on without it and do not bring it up again.
 
 ## Rules
 
@@ -41,7 +42,7 @@ Status: draft | confirmed · Updated: <date> · Rankin brand id: <id> · Plan: <
 - What we must never be described as: <optional>
 
 ## 4. Capacity (decides what the plan can ask for)
-- Placements / link-building budget per month: <amount or "none">
+- Outreach and digital PR: <who can contact editors and publishers, hours per month, or "none">
 - Content: <who writes, how many pieces per month>
 - Site changes: <who, how fast>
 - Community, video, reviews: <what is realistic>

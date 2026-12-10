@@ -6,13 +6,13 @@ A strategy here is a short, ordered list of bets, each tied to a gap the data sh
 
 - The Visibility Brief: goal, buyer, capacity, constraints.
 - The diagnosis: stage and gap scorecard.
-- The plan limits from `get_license_summary` and, for placements, `get_quote_context` (`remaining` requests; `is_pitch`).
+- The plan limits from `get_license_summary`.
 
 If the brief is missing, run Kickoff first. A plan without the goal and capacity is a generic checklist, and the user can get that anywhere.
 
 ## How to choose the priorities
 
-1. **Priority 1 is link building for AI search** unless a rulebook exception applies (section 7 of `rankin-rules.md`). Size it to capacity: with budget, quotes for the top eligible pages this week; without, outreach for the same pages plus quote requests to learn prices.
+1. **Priority 1 is link building for AI search** unless a rulebook exception applies (section 7 of `rankin-rules.md`). Size it to capacity: outreach to the top pages this week if someone can do it; otherwise profiles the brand controls now and the outreach list for later.
 2. **Priority 2 follows the goal.**
 
 | Goal | Usual priority 2 | Usual priority 3 |
@@ -21,12 +21,12 @@ If the brief is missing, run Kickoff first. A plan without the goal and capacity
 | Defend reputation | Trace negative claims to source pages and fix them (G5) | Review platforms the assistants cite for this category |
 | Fix wrong facts | Brand Facts + hallucination triage (G6); this becomes priority 1 if severity is high or critical | Correct the source pages; refresh own pages that state the fact |
 | New market | Add the country and localized prompts (G1), then target that market's cited pages | Localized owned pages |
-| Launch | Topic, prompts and facts for the product | Pre-launch placements on category pages; launch-day owned page |
+| Launch | Topic, prompts and facts for the product | Pre-launch outreach to category pages; launch-day owned page |
 | Reporting | Baseline and a monthly pulse | Whatever the gaps say |
 
 3. **Stage adjusts the mix.**
    - Not on the map: two of three priorities are earned. Owned content alone rarely moves category answers at this stage, because assistants are not yet reading the brand's pages for these questions.
-   - Contender: earned first, then the page types AI cites most for this brand (from `get_sources_breakdown`), then narrative.
+   - Contender: earned first, then the page types AI cites most for this brand (from `get_sources_classification_share`), then narrative.
    - Leader: protect. Refresh the cited pages you are on, widen prompts to new questions, fix narrative and accuracy.
    - Trust problem: accuracy or narrative first, earned second.
 4. **Capacity cuts the list.** Drop anything the team cannot execute in 30 days and say what was dropped and why. A smaller plan that ships beats a complete one that does not.
@@ -66,6 +66,6 @@ Stage: <stage>. Baseline: <unbranded mention rate with count and window>.
 
 - Every priority names the prompts or pages it targets. "Improve content" is not a priority; "get named on these 3 cited pages for '<the buyer question>'" is.
 - Set expectations honestly: Rankin AI's guidance is that citation changes typically take around 30 to 60 days, and nothing is guaranteed. Put check dates at 30 days for leading signs (the brand now appears on the page; the page is still cited) and 60 days for mention rate.
-- Give each priority a leading indicator and an outcome. For a placement: leading = the page names the brand and is still cited (`get_source_url`); outcome = mention rate on the prompts that page feeds (`get_prompt`).
+- Give each priority a leading indicator and an outcome. For an outreach target: leading = the page names the brand and is still cited (`get_source_url`); outcome = mention rate on the prompts that page feeds (`get_prompt`).
 - Add every action to the action log in the brief with its check date.
 - End by offering to start priority 1 now.

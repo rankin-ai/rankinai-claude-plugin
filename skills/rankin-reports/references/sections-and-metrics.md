@@ -1,6 +1,6 @@
 # Sections, metrics and the calls behind them
 
-Pull only what the chosen sections need. Every call below takes the `brand_id` and the report's period; add the country when one is chosen. Tools not in the core list are reached with `find_tools` (one-word query) and `call_tool`.
+Pull only what the chosen sections need. Every call below takes the `brand_id` and the report's period; add the country when one is chosen.
 
 ## The light call list
 
@@ -13,14 +13,13 @@ Pull only what the chosen sections need. Every call below takes the `brand_id` a
 | D Topics | `list_topics` | Per topic: questions, answers, mentions, top rival |
 | E Citations | `get_dashboard_citations` | Citation rate, top 15 cited sites with change |
 | E totals | `list_sources` with `sort: urls`, `order: asc`, `limit: 1` | Read `stats` only: cited pages, sites, new sites, citations |
-| E types | `get_sources_breakdown` | By site type and page type |
+| E types | `get_sources_classification_share` | By site type and page type |
 | Targets | `list_sources` filtered to editorial sites and list or comparison pages where the brand is not mentioned, small `limit` | Pages to get named on |
 | Movers | `get_sources_trends` | Emerging and declining sites, Reddit and YouTube |
 | F Sentiment | `get_semantic_aspects` (`limit` 3 or less), `get_semantic_attributes` (`limit` 5 or less) | Weakest and strongest aspects |
 | F Accuracy | `get_dashboard_hallucinations`, `list_brand_facts` | Wrong statements, facts saved |
 | G Site | `list_site_audits`, `get_dashboard_eeat` | Last audit date, scores |
-| Actions | `get_quote_context` | The user's own quote allowance and what is used |
-| Style | `get_white_label_settings`, `get_white_label_logo` | Saved report style |
+| Style | `get_white_label_settings`, `get_white_label_logo` | Report style saved in the Rankin AI app (read only) |
 
 Hazards (details in `rankin-rules.md`): never call `list_sources` or `get_semantic_gap` without filters; the site leaderboard is by domain (15 rows) and that is the default. A page-level leaderboard is heavy on the user's usage, so offer it only if asked and say so.
 

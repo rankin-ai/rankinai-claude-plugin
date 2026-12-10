@@ -17,7 +17,7 @@ Rankin AI's Content Hub moves an item through stages: opportunity → brief → 
 
 ## B. From an existing page (optimization)
 
-1. `create_content_item` with `title`, `item_type: optimize` and `source_url` (the page is scraped into `source_markdown`). If the scrape fails, `crawl_content_item`.
+1. `create_content_item` with `title`, `item_type: optimize` and `source_url` (Rankin AI fetches the page into `source_markdown`). If the fetch fails, `crawl_content_item`.
 2. Review the page against `page-checklist.md` and tell the user what is missing, concretely.
 3. `optimize_content_item` rewrites `source_markdown` for AI search and saves `optimized_markdown` with a summary of changes. 1 generation credit; can take a few minutes.
 4. Compare before and after for the user: what changed and why each change helps. Check every fact against Brand Facts. `score_content_item`.
@@ -39,4 +39,4 @@ Rankin AI's Content Hub moves an item through stages: opportunity → brief → 
 
 ## Planning a month
 
-For a small team: one optimization of an existing high-intent page, one new comparison or "best for" page, and one refresh. Tie each to prompts in the plan, and note which will serve as link targets for placements.
+For a small team: one optimization of an existing high-intent page, one new comparison or "best for" page, and one refresh. Tie each to prompts in the plan, and note which will be the page to point to in outreach.

@@ -57,7 +57,7 @@ Examples (form only):
 
 ## Step 5: size it
 
-- Check `get_feature_limit` for `prompts_count` and `topics_count`.
+- Check `get_license_summary` for `prompts_count` and `topics_count`.
 - Daily answers = active prompts × assistants. A prompt needs about 30 answers before its rate is readable, which at three assistants daily is roughly 10 days.
 - For agencies, credits used per run = prompts × assistants; check `get_execution_plan` (`promptCap`, `intervalDays`, `modelSet`).
 - Fewer good prompts beat many weak ones. For a first setup on a small plan, 20 to 30 well-chosen prompts is a solid base.

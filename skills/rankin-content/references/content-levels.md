@@ -62,7 +62,7 @@ What ours will have that these don't: <3 to 5 points>
 <Page type, rough length, tables or comparisons to include, date line, author and credentials>
 
 ## Where it lives and what links to it
-<URL or section; internal links; whether it will be a destination for placements>
+<URL or section; internal links; whether it will be the page to point to in outreach>
 
 ## Voice
 <The five-line voice note>
@@ -113,4 +113,4 @@ Deliver the draft as a document the user can edit by default (their format if th
 - Ideas → Brief: only for the idea the user picks.
 - Report or strategy → Brief: carry over the evidence that created the action; do not re-ask what the report already established.
 - Brief → Draft: only when the facts table is complete enough; otherwise write with markers and say what is missing.
-- Draft → Published: `content-pipeline.md` (C) for tracking, and offer the placement step from rankin-get-mentioned.
+- Draft → Published: `content-pipeline.md` (C) for tracking, and offer the outreach step from rankin-get-mentioned.
