@@ -19,6 +19,12 @@ RankinAI connector and asks you to sign in with your RankinAI account (OAuth). T
 plugin contains no API keys. In Claude Code, run `/mcp` to sign in and check the
 connection.
 
+**Claude Code, from this repository:**
+
+```
+/plugin install rankinai --marketplace rankin-ai/rankinai-claude-plugin
+```
+
 **ChatGPT.** Add the **RankinAI** plugin from the ChatGPT plugin directory and sign in
 with your RankinAI account (OAuth).
 

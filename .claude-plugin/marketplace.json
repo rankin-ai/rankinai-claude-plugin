@@ -1,0 +1,17 @@
+{
+  "name": "rankinai",
+  "owner": { "name": "RankinAI", "url": "https://rankinai.io" },
+  "metadata": {
+    "description": "RankinAI plugins for Claude: AI search visibility skills and the RankinAI connector."
+  },
+  "plugins": [
+    {
+      "name": "rankinai",
+      "source": "./",
+      "description": "See what ChatGPT, Gemini, Google AI Mode and other AI assistants tell buyers about your brand, why, and what to do about it.",
+      "version": "0.2.0",
+      "homepage": "https://rankinai.io/mcp",
+      "license": "MIT"
+    }
+  ]
+}
